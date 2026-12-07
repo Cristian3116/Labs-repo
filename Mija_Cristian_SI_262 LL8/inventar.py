@@ -31,6 +31,7 @@ def pe_servicii(tinte):
         if serviciu not in grupe:
            grupe[serviciu] = []
         grupe[serviciu].append(port)
+    return grupe 
 
 
 def peste_prag(tinte, prag):
