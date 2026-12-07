@@ -36,8 +36,8 @@ def peste_prag(tinte, prag):
     """Lista gazdelor cu un port mai mare decat pragul."""
     rezultat = []
     for t in tinte:
-        port = int(t["port"])
-        if port > prag:
+        port = port_valid(t["port"])
+        if port is not None and port > prag:
             rezultat.append(t["gazda"])
         return rezultat
 
